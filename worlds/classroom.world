@@ -1,0 +1,63 @@
+<sdf version="1.6">
+  <world name="classroom">
+
+    <include><uri>model://ground_plane</uri></include>
+    <include><uri>model://sun</uri></include>
+
+    <!-- WALLS -->
+    <model name="wall1"><static>true</static><pose>0 5 1 0 0 0</pose>
+      <link name="l"><collision name="c"><geometry><box><size>10 0.2 2</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>10 0.2 2</size></box></geometry></visual></link>
+    </model>
+
+    <model name="wall2"><static>true</static><pose>0 -5 1 0 0 0</pose>
+      <link name="l"><collision name="c"><geometry><box><size>10 0.2 2</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>10 0.2 2</size></box></geometry></visual></link>
+    </model>
+
+    <model name="wall3"><static>true</static><pose>-5 0 1 0 0 0</pose>
+      <link name="l"><collision name="c"><geometry><box><size>0.2 10 2</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.2 10 2</size></box></geometry></visual></link>
+    </model>
+
+    <model name="wall4"><static>true</static><pose>5 0 1 0 0 0</pose>
+      <link name="l"><collision name="c"><geometry><box><size>0.2 10 2</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>0.2 10 2</size></box></geometry></visual></link>
+    </model>
+
+    <!-- TEACHER DESK -->
+    <model name="teacher"><static>true</static><pose>0 3 0.4 0 0 0</pose>
+      <link name="l"><collision name="c"><geometry><box><size>2 1 0.8</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>2 1 0.8</size></box></geometry></visual></link>
+    </model>
+
+    <!-- STUDENT DESKS -->
+    <model name="desk1"><static>true</static><pose>-2 1 0.3 0 0 0</pose>
+      <link name="l"><collision name="c"><geometry><box><size>1 1 0.6</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>1 1 0.6</size></box></geometry></visual></link>
+    </model>
+
+    <model name="desk2"><static>true</static><pose>2 1 0.3 0 0 0</pose>
+      <link name="l"><collision name="c"><geometry><box><size>1 1 0.6</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>1 1 0.6</size></box></geometry></visual></link>
+    </model>
+
+    <model name="desk3"><static>true</static><pose>-2 -1 0.3 0 0 0</pose>
+      <link name="l"><collision name="c"><geometry><box><size>1 1 0.6</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>1 1 0.6</size></box></geometry></visual></link>
+    </model>
+
+    <model name="desk4"><static>true</static><pose>2 -1 0.3 0 0 0</pose>
+      <link name="l"><collision name="c"><geometry><box><size>1 1 0.6</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>1 1 0.6</size></box></geometry></visual></link>
+    </model>
+
+    <!-- TOP VIEW -->
+    <gui>
+      <camera name="top">
+        <pose>0 0 15 0 -1.57 0</pose>
+      </camera>
+    </gui>
+
+  </world>
+</sdf>
